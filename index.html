@@ -13,6 +13,19 @@
   <body>
     <div class="snow" aria-hidden="true"></div>
     <main class="page-shell">
+      <section id="welcome" class="welcome-card">
+        <div class="welcome-mark">✦</div>
+        <p class="eyebrow">Una carta para compartir</p>
+        <h1>¿Quién eres?</h1>
+        <p>Escribe tu nombre para abrir tu lista de deseos. Solo podrás editar tus propios regalos.</p>
+        <form id="nameForm" class="name-form">
+          <label for="nameInput">Tu nombre</label>
+          <div class="name-input-row"><input id="nameInput" autocomplete="off" placeholder="Por ejemplo, Neli" required /><button class="button button-primary" type="submit">Entrar</button></div>
+          <small id="nameError" class="name-error" role="alert"></small>
+        </form>
+      </section>
+
+      <div id="appContent" class="app-content">
       <header class="hero">
         <div class="topbar">
           <span class="stamp">Nº 24 · Polo Norte</span>
@@ -37,6 +50,7 @@
         </div>
         <div class="actions">
           <button id="shareButton" class="button button-primary" type="button"><span>↗</span> Compartir carta</button>
+          <button id="generalButton" class="button button-ghost" type="button">Abrir enlace general</button>
         </div>
       </section>
 
@@ -47,6 +61,7 @@
         <span aria-hidden="true">♥</span>
         <span>La magia empieza con un deseo</span>
       </footer>
+      </div>
     </main>
     <div id="toast" class="toast" role="status" aria-live="polite"></div>
     <script src="script.js"></script>
