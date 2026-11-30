@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0b3d3d" />
+    <title>La carta de Papá Noel</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="snow" aria-hidden="true"></div>
+    <main class="page-shell">
+      <header class="hero">
+        <div class="topbar">
+          <span class="stamp">Nº 24 · Polo Norte</span>
+          <span class="ornament" aria-hidden="true">✦</span>
+          <span class="date">Carta de deseos</span>
+        </div>
+        <div class="hero-copy">
+          <p class="eyebrow">Para sus Majestades los Reyes Magos</p>
+          <h1>La carta de<br /><em>Papá Noel</em></h1>
+          <p class="intro">Un rincón para anotar esos regalos que hacen especial la Navidad. Añade ideas, pega tus enlaces y comparte la carta con quien quieras.</p>
+        </div>
+        <div class="hero-decoration" aria-hidden="true">
+          <span class="star star-one">✦</span><span class="star star-two">✧</span><span class="star star-three">✦</span>
+          <span class="tree">🎄</span>
+        </div>
+      </header>
+
+      <section class="toolbar" aria-label="Acciones de la carta">
+        <div class="progress-wrap">
+          <div class="progress-label"><span id="progressText">0 regalos apuntados</span><span id="progressPercent">0%</span></div>
+          <div class="progress-track"><div id="progressBar" class="progress-bar"></div></div>
+        </div>
+        <div class="actions">
+          <button id="shareButton" class="button button-primary" type="button"><span>↗</span> Compartir carta</button>
+        </div>
+      </section>
+
+      <section id="peopleGrid" class="people-grid" aria-label="Personas de la carta"></section>
+
+      <footer class="footer">
+        <span>Hecho con ilusión desde el Polo Norte</span>
+        <span aria-hidden="true">♥</span>
+        <span>La magia empieza con un deseo</span>
+      </footer>
+    </main>
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    <script src="script.js"></script>
+  </body>
+</html>
